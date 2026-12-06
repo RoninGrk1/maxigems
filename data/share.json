@@ -3404,9 +3404,9 @@
   "4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump": {
    "v": 1,
    "peak": 1,
-   "cur": 1,
-   "curMc": 95255,
-   "status": "live",
+   "cur": 0.18,
+   "curMc": 16732,
+   "status": "rugged",
    "peakMc": 95255,
    "hasCard": true,
    "symbol": "Satoshi"
@@ -3414,12 +3414,22 @@
   "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump": {
    "v": 1,
    "peak": 1,
-   "cur": 1,
-   "curMc": 411778,
-   "status": "live",
+   "cur": 0,
+   "curMc": 1149,
+   "status": "pulled",
    "peakMc": 411778,
    "hasCard": true,
    "symbol": "P=U55Y"
+  },
+  "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": {
+   "v": 1,
+   "peak": 1,
+   "cur": 1,
+   "curMc": 241477,
+   "status": "live",
+   "peakMc": 241477,
+   "hasCard": true,
+   "symbol": "Blep"
   }
  }
 }
