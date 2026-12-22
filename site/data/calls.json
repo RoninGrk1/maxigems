@@ -1,8 +1,104 @@
 {
-  "updatedAt": "2026-12-22T17:43:38.283Z",
+  "updatedAt": "2026-12-22T22:30:18.085Z",
   "telegramChannelUrl": "https://t.me/maxigems_calls",
   "count": 100,
   "calls": [
+    {
+      "address": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+      "name": "Syrup",
+      "symbol": "SYRUP",
+      "chain": "solana",
+      "dex": "pumpswap",
+      "pairAddress": "Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/7KJjGOjvOge8QtET?width=800&height=800&quality=95&format=auto",
+      "calledAt": "2026-12-22T22:30:18.085Z",
+      "score": 81,
+      "priceAtCall": 0.0001285,
+      "mcAtCall": 128504,
+      "liquidity": 24675.28,
+      "volume24h": 718971.7,
+      "change": {
+        "m5": -2.39,
+        "h1": 32.45,
+        "h6": 406,
+        "h24": 406
+      },
+      "currentPrice": 0.0001285,
+      "currentMc": 128504,
+      "currentLiquidity": 24675.28,
+      "currentMultiple": 1,
+      "athMultiple": 1,
+      "athMc": 128504,
+      "athAt": "2026-12-22T22:30:18.085Z",
+      "peakMc": 128504,
+      "peakAt": "2026-12-22T22:30:18.085Z",
+      "status": "active",
+      "ruggedAt": null,
+      "safety": {
+        "mint": true,
+        "freeze": true,
+        "lp": 100,
+        "top10": 32.9
+      },
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
+        "solscan": "https://solscan.io/token/R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+        "birdeye": "https://birdeye.so/token/R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp?chain=solana",
+        "photon": "https://photon-sol.tinyastro.io/en/lp/Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
+        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+        "jupiter": "https://jup.ag/swap/SOL-R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+        "pumpfun": null
+      },
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
+    },
+    {
+      "address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+      "name": "Qavvi",
+      "symbol": "Qavvi",
+      "chain": "solana",
+      "dex": "pumpswap",
+      "pairAddress": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/tI1GyNz4U5Tei1Jb?width=800&height=800&quality=95&format=auto",
+      "calledAt": "2026-12-22T22:30:18.085Z",
+      "score": 81,
+      "priceAtCall": 0.00009842,
+      "mcAtCall": 98309,
+      "liquidity": 21518.7,
+      "volume24h": 713918.86,
+      "change": {
+        "m5": 2,
+        "h1": 65.72,
+        "h6": 329,
+        "h24": 329
+      },
+      "currentPrice": 0.00009842,
+      "currentMc": 98309,
+      "currentLiquidity": 21518.7,
+      "currentMultiple": 1,
+      "athMultiple": 1,
+      "athMc": 98309,
+      "athAt": "2026-12-22T22:30:18.085Z",
+      "peakMc": 98309,
+      "peakAt": "2026-12-22T22:30:18.085Z",
+      "status": "active",
+      "ruggedAt": null,
+      "safety": {
+        "mint": true,
+        "freeze": true,
+        "lp": 100,
+        "top10": 25.4
+      },
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+        "solscan": "https://solscan.io/token/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+        "birdeye": "https://birdeye.so/token/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump?chain=solana",
+        "photon": "https://photon-sol.tinyastro.io/en/lp/9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+        "jupiter": "https://jup.ag/swap/SOL-F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+        "pumpfun": "https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump"
+      },
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
+    },
     {
       "address": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
       "name": "SANTA SWEENY",
@@ -23,17 +119,17 @@
         "h6": 149,
         "h24": 563
       },
-      "currentPrice": 0.0005315,
-      "currentMc": 531496,
-      "currentLiquidity": 47437.91,
-      "currentMultiple": 1,
+      "currentPrice": 0.000001277,
+      "currentMc": 1277,
+      "currentLiquidity": 1442.59,
+      "currentMultiple": 0.0024,
       "athMultiple": 1,
       "athMc": 531496,
       "athAt": "2026-12-22T17:43:38.283Z",
       "peakMc": 531496,
       "peakAt": "2026-12-22T17:43:38.283Z",
-      "status": "active",
-      "ruggedAt": null,
+      "status": "rugged",
+      "ruggedAt": "2026-12-22T22:30:18.085Z",
       "safety": {
         "mint": true,
         "freeze": true,
@@ -49,7 +145,7 @@
         "jupiter": "https://jup.ag/swap/SOL-GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
         "pumpfun": "https://pump.fun/coin/GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
@@ -71,17 +167,17 @@
         "h6": 416,
         "h24": 416
       },
-      "currentPrice": 0.0001227,
-      "currentMc": 122533,
-      "currentLiquidity": 21387.48,
-      "currentMultiple": 1,
+      "currentPrice": 0.000002136,
+      "currentMc": 2133,
+      "currentLiquidity": 1999.19,
+      "currentMultiple": 0.0174,
       "athMultiple": 1,
       "athMc": 122533,
       "athAt": "2026-12-22T17:43:38.283Z",
       "peakMc": 122533,
       "peakAt": "2026-12-22T17:43:38.283Z",
-      "status": "active",
-      "ruggedAt": null,
+      "status": "rugged",
+      "ruggedAt": "2026-12-22T22:30:18.085Z",
       "safety": {
         "mint": true,
         "freeze": true,
@@ -97,7 +193,7 @@
         "jupiter": "https://jup.ag/swap/SOL-G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
         "pumpfun": "https://pump.fun/coin/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
@@ -119,10 +215,10 @@
         "h6": 540,
         "h24": 540
       },
-      "currentPrice": 0.0004204,
-      "currentMc": 419861,
-      "currentLiquidity": 47857.63,
-      "currentMultiple": 2.5479,
+      "currentPrice": 0.0002194,
+      "currentMc": 219180,
+      "currentLiquidity": 36106.07,
+      "currentMultiple": 1.3297,
       "athMultiple": 2.5479,
       "athMc": 419861,
       "athAt": "2026-12-22T17:43:38.283Z",
@@ -145,7 +241,7 @@
         "jupiter": "https://jup.ag/swap/SOL-6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
         "pumpfun": null
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
@@ -167,10 +263,10 @@
         "h6": -1.59,
         "h24": 650
       },
-      "currentPrice": 0.00001733,
-      "currentMc": 17295,
-      "currentLiquidity": 8578.64,
-      "currentMultiple": 0.1046,
+      "currentPrice": 0.00001193,
+      "currentMc": 11915,
+      "currentLiquidity": 7237.52,
+      "currentMultiple": 0.072,
       "athMultiple": 1,
       "athMc": 165432,
       "athAt": "2026-12-21T15:57:24.343Z",
@@ -193,7 +289,7 @@
         "jupiter": "https://jup.ag/swap/SOL-cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
         "pumpfun": "https://pump.fun/coin/cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
@@ -215,10 +311,10 @@
         "h6": 418,
         "h24": 520
       },
-      "currentPrice": 0.00002937,
-      "currentMc": 29377,
-      "currentLiquidity": 12121.15,
-      "currentMultiple": 0.1825,
+      "currentPrice": 0.00003548,
+      "currentMc": 35489,
+      "currentLiquidity": 14033.62,
+      "currentMultiple": 0.2205,
       "athMultiple": 1,
       "athMc": 160953,
       "athAt": "2026-12-21T00:45:29.588Z",
@@ -241,7 +337,7 @@
         "jupiter": "https://jup.ag/swap/SOL-6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
         "pumpfun": "https://pump.fun/coin/6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
@@ -263,10 +359,10 @@
         "h6": 366,
         "h24": 366
       },
-      "currentPrice": 0.00001772,
-      "currentMc": 17693,
-      "currentLiquidity": 10362.45,
-      "currentMultiple": 0.0796,
+      "currentPrice": 0.00002816,
+      "currentMc": 28113,
+      "currentLiquidity": 14100.29,
+      "currentMultiple": 0.1266,
       "athMultiple": 1,
       "athMc": 222212,
       "athAt": "2026-12-20T21:45:02.498Z",
@@ -289,7 +385,7 @@
         "jupiter": "https://jup.ag/swap/SOL-Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
         "pumpfun": null
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
@@ -311,10 +407,10 @@
         "h6": 840,
         "h24": 840
       },
-      "currentPrice": 0.00001019,
-      "currentMc": 10200,
-      "currentLiquidity": 6851.29,
-      "currentMultiple": 0.044,
+      "currentPrice": 0.00001838,
+      "currentMc": 18382,
+      "currentLiquidity": 9623.08,
+      "currentMultiple": 0.0794,
       "athMultiple": 1,
       "athMc": 231553,
       "athAt": "2026-12-20T18:16:22.283Z",
@@ -337,7 +433,7 @@
         "jupiter": "https://jup.ag/swap/SOL-F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
         "pumpfun": null
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
@@ -359,10 +455,10 @@
         "h6": 525,
         "h24": 525
       },
-      "currentPrice": 0.000005562,
-      "currentMc": 5396,
-      "currentLiquidity": 5199.69,
-      "currentMultiple": 0.0353,
+      "currentPrice": 0.000004546,
+      "currentMc": 4410,
+      "currentLiquidity": 4975.67,
+      "currentMultiple": 0.0289,
       "athMultiple": 1,
       "athMc": 152750,
       "athAt": "2026-12-20T18:16:22.283Z",
@@ -385,7 +481,7 @@
         "jupiter": "https://jup.ag/swap/SOL-9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
         "pumpfun": null
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump",
@@ -433,7 +529,7 @@
         "jupiter": "https://jup.ag/swap/SOL-6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump",
         "pumpfun": "https://pump.fun/coin/6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
@@ -455,10 +551,10 @@
         "h6": 559,
         "h24": 559
       },
-      "currentPrice": 0.00004769,
-      "currentMc": 47595,
-      "currentLiquidity": 16240.92,
-      "currentMultiple": 0.2776,
+      "currentPrice": 0.00003717,
+      "currentMc": 37099,
+      "currentLiquidity": 14891.1,
+      "currentMultiple": 0.2164,
       "athMultiple": 1.8877,
       "athMc": 323702,
       "athAt": "2026-12-19T23:16:53.355Z",
@@ -481,7 +577,7 @@
         "jupiter": "https://jup.ag/swap/SOL-HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
         "pumpfun": "https://pump.fun/coin/HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
@@ -503,10 +599,10 @@
         "h6": 1182,
         "h24": 1182
       },
-      "currentPrice": 0.0002066,
-      "currentMc": 206646,
-      "currentLiquidity": 36022.52,
-      "currentMultiple": 0.5536,
+      "currentPrice": 0.0001284,
+      "currentMc": 128436,
+      "currentLiquidity": 29577.93,
+      "currentMultiple": 0.3441,
       "athMultiple": 2.7546,
       "athMc": 1028196,
       "athAt": "2026-12-20T18:16:22.283Z",
@@ -529,7 +625,7 @@
         "jupiter": "https://jup.ag/swap/SOL-9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
         "pumpfun": "https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
@@ -551,10 +647,10 @@
         "h6": -7.58,
         "h24": -15.43
       },
-      "currentPrice": 0.0003906,
-      "currentMc": 390685,
-      "currentLiquidity": 45087.37,
-      "currentMultiple": 1.9908,
+      "currentPrice": 0.0003481,
+      "currentMc": 348194,
+      "currentLiquidity": 44407.45,
+      "currentMultiple": 1.7742,
       "athMultiple": 2.4954,
       "athMc": 489618,
       "athAt": "2026-12-21T22:52:10.541Z",
@@ -577,7 +673,7 @@
         "jupiter": "https://jup.ag/swap/SOL-7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
         "pumpfun": "https://pump.fun/coin/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
@@ -599,17 +695,17 @@
         "h6": 36.33,
         "h24": 117
       },
-      "currentPrice": 0.00009187,
-      "currentMc": 91710,
-      "currentLiquidity": 22830.11,
-      "currentMultiple": 0.4923,
+      "currentPrice": 0.00002041,
+      "currentMc": 20384,
+      "currentLiquidity": 10776,
+      "currentMultiple": 0.1094,
       "athMultiple": 1.462,
       "athMc": 272411,
       "athAt": "2026-12-20T14:02:21.550Z",
       "peakMc": 272411,
       "peakAt": "2026-12-20T14:02:21.550Z",
-      "status": "active",
-      "ruggedAt": null,
+      "status": "rugged",
+      "ruggedAt": "2026-12-22T22:30:18.085Z",
       "safety": {
         "mint": true,
         "freeze": true,
@@ -625,7 +721,7 @@
         "jupiter": "https://jup.ag/swap/SOL-C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
         "pumpfun": "https://pump.fun/coin/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
@@ -673,7 +769,7 @@
         "jupiter": "https://jup.ag/swap/SOL-6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
         "pumpfun": "https://pump.fun/coin/6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
@@ -695,10 +791,10 @@
         "h6": 968,
         "h24": 968
       },
-      "currentPrice": 0.00006714,
-      "currentMc": 67059,
-      "currentLiquidity": 18615.63,
-      "currentMultiple": 0.2659,
+      "currentPrice": 0.00007833,
+      "currentMc": 78233,
+      "currentLiquidity": 21151.59,
+      "currentMultiple": 0.3102,
       "athMultiple": 1.7259,
       "athMc": 435339,
       "athAt": "2026-12-19T20:25:56.448Z",
@@ -721,7 +817,7 @@
         "jupiter": "https://jup.ag/swap/SOL-8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
         "pumpfun": "https://pump.fun/coin/8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
@@ -743,17 +839,17 @@
         "h6": 154,
         "h24": 93.09
       },
-      "currentPrice": 0.0001453,
-      "currentMc": 145324,
-      "currentLiquidity": 32397,
-      "currentMultiple": 0.2568,
+      "currentPrice": 0.0001121,
+      "currentMc": 112105,
+      "currentLiquidity": 29611.87,
+      "currentMultiple": 0.1981,
       "athMultiple": 1,
       "athMc": 565922,
       "athAt": "2026-12-18T18:42:47.973Z",
       "peakMc": 565922,
       "peakAt": "2026-12-18T18:42:47.973Z",
-      "status": "active",
-      "ruggedAt": null,
+      "status": "rugged",
+      "ruggedAt": "2026-12-22T22:30:18.085Z",
       "safety": {
         "mint": true,
         "freeze": true,
@@ -769,7 +865,7 @@
         "jupiter": "https://jup.ag/swap/SOL-63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
         "pumpfun": "https://pump.fun/coin/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
@@ -791,10 +887,10 @@
         "h6": 1456,
         "h24": 1456
       },
-      "currentPrice": 0.000001392,
-      "currentMc": 1391,
-      "currentLiquidity": 1543.32,
-      "currentMultiple": 0.0038,
+      "currentPrice": 0.000001496,
+      "currentMc": 1494,
+      "currentLiquidity": 1658.38,
+      "currentMultiple": 0.0041,
       "athMultiple": 1,
       "athMc": 365868,
       "athAt": "2026-12-17T13:20:16.573Z",
@@ -817,7 +913,7 @@
         "jupiter": "https://jup.ag/swap/SOL-JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
         "pumpfun": "https://pump.fun/coin/JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -839,9 +935,9 @@
         "h6": 938,
         "h24": 938
       },
-      "currentPrice": 0.000001589,
-      "currentMc": 1589,
-      "currentLiquidity": 1727.07,
+      "currentPrice": 0.000001571,
+      "currentMc": 1571,
+      "currentLiquidity": 1713.18,
       "currentMultiple": 0.002,
       "athMultiple": 1,
       "athMc": 776104,
@@ -865,7 +961,7 @@
         "jupiter": "https://jup.ag/swap/SOL-FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
         "pumpfun": "https://pump.fun/coin/FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump"
       },
-      "lastUpdated": "2026-12-21T06:27:05.798Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
@@ -887,10 +983,10 @@
         "h6": 1172,
         "h24": 1172
       },
-      "currentPrice": 0.00004794,
-      "currentMc": 47866,
-      "currentLiquidity": 17617.94,
-      "currentMultiple": 0.142,
+      "currentPrice": 0.0000402,
+      "currentMc": 40137,
+      "currentLiquidity": 16738.92,
+      "currentMultiple": 0.1191,
       "athMultiple": 1,
       "athMc": 337011,
       "athAt": "2026-12-16T07:29:55.147Z",
@@ -913,7 +1009,7 @@
         "jupiter": "https://jup.ag/swap/SOL-7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
         "pumpfun": "https://pump.fun/coin/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
@@ -935,10 +1031,10 @@
         "h6": -12.01,
         "h24": 462
       },
-      "currentPrice": 0.00000577,
-      "currentMc": 5766,
-      "currentLiquidity": 4086.79,
-      "currentMultiple": 0.0409,
+      "currentPrice": 0.000005546,
+      "currentMc": 5541,
+      "currentLiquidity": 4106.05,
+      "currentMultiple": 0.0393,
       "athMultiple": 1,
       "athMc": 141159,
       "athAt": "2026-12-16T07:29:55.147Z",
@@ -961,7 +1057,7 @@
         "jupiter": "https://jup.ag/swap/SOL-8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
         "pumpfun": "https://pump.fun/coin/8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump"
       },
-      "lastUpdated": "2026-12-22T17:43:38.283Z"
+      "lastUpdated": "2026-12-22T22:30:18.085Z"
     },
     {
       "address": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
@@ -4704,102 +4800,6 @@
         "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=AYfuRfhDGPP5DKeNNp2oVPDjrYZtZttS1FMKS3jpump",
         "jupiter": "https://jup.ag/swap/SOL-AYfuRfhDGPP5DKeNNp2oVPDjrYZtZttS1FMKS3jpump",
         "pumpfun": "https://pump.fun/coin/AYfuRfhDGPP5DKeNNp2oVPDjrYZtZttS1FMKS3jpump"
-      },
-      "lastUpdated": "2026-11-25T01:53:06.087Z"
-    },
-    {
-      "address": "BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump",
-      "name": "Calypso",
-      "symbol": "Calypso",
-      "chain": "solana",
-      "dex": "pumpswap",
-      "pairAddress": "CC8RzX1HHbMS1oEz4AAmmGxxyczCzMrehvXTVzGhtVC5",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/5vfYUVwZa4tHUExy?width=800&height=800&quality=95&format=auto",
-      "calledAt": "2026-11-18T07:51:50.964Z",
-      "score": 76,
-      "priceAtCall": 0.00008215,
-      "mcAtCall": 78951,
-      "liquidity": 23855.01,
-      "volume24h": 302151.78,
-      "change": {
-        "m5": 9.03,
-        "h1": 11.26,
-        "h6": 80.42,
-        "h24": 80.42
-      },
-      "currentPrice": 0.000002179,
-      "currentMc": 2092,
-      "currentLiquidity": 2171.4,
-      "currentMultiple": 0.0265,
-      "athMultiple": 1,
-      "athMc": 78951,
-      "athAt": "2026-11-18T07:51:50.964Z",
-      "peakMc": 78951,
-      "peakAt": "2026-11-18T07:51:50.964Z",
-      "status": "rugged",
-      "ruggedAt": "2026-11-19T21:42:42.855Z",
-      "safety": {
-        "mint": true,
-        "freeze": true,
-        "lp": 100,
-        "top10": 22.2
-      },
-      "links": {
-        "dexscreener": "https://dexscreener.com/solana/CC8RzX1HHbMS1oEz4AAmmGxxyczCzMrehvXTVzGhtVC5",
-        "solscan": "https://solscan.io/token/BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump",
-        "birdeye": "https://birdeye.so/token/BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump?chain=solana",
-        "photon": "https://photon-sol.tinyastro.io/en/lp/CC8RzX1HHbMS1oEz4AAmmGxxyczCzMrehvXTVzGhtVC5",
-        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump",
-        "jupiter": "https://jup.ag/swap/SOL-BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump",
-        "pumpfun": "https://pump.fun/coin/BM52Wwq9ikCqnmJUdUjMbUohyWsuDaHb1mKhw4yqpump"
-      },
-      "lastUpdated": "2026-11-25T01:53:06.087Z"
-    },
-    {
-      "address": "BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump",
-      "name": "Jason & Lucia",
-      "symbol": "JALU",
-      "chain": "solana",
-      "dex": "pumpswap",
-      "pairAddress": "GnwWXPwh9VyYT9e7tj7dADkuU95Q5CC2VTBpQERECvfy",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/ZI296pvOuj7UsZGd?width=800&height=800&quality=95&format=auto",
-      "calledAt": "2026-11-18T07:51:50.964Z",
-      "score": 71,
-      "priceAtCall": 0.0004657,
-      "mcAtCall": 463089,
-      "liquidity": 51950.7,
-      "volume24h": 1887300.2,
-      "change": {
-        "m5": 6.87,
-        "h1": 10.56,
-        "h6": -40,
-        "h24": 893
-      },
-      "currentPrice": 0.000001818,
-      "currentMc": 1808,
-      "currentLiquidity": 2207.8,
-      "currentMultiple": 0.0039,
-      "athMultiple": 1,
-      "athMc": 463089,
-      "athAt": "2026-11-18T07:51:50.964Z",
-      "peakMc": 463089,
-      "peakAt": "2026-11-18T07:51:50.964Z",
-      "status": "rugged",
-      "ruggedAt": "2026-11-18T23:15:13.774Z",
-      "safety": {
-        "mint": true,
-        "freeze": true,
-        "lp": 100,
-        "top10": 2.4
-      },
-      "links": {
-        "dexscreener": "https://dexscreener.com/solana/GnwWXPwh9VyYT9e7tj7dADkuU95Q5CC2VTBpQERECvfy",
-        "solscan": "https://solscan.io/token/BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump",
-        "birdeye": "https://birdeye.so/token/BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump?chain=solana",
-        "photon": "https://photon-sol.tinyastro.io/en/lp/GnwWXPwh9VyYT9e7tj7dADkuU95Q5CC2VTBpQERECvfy",
-        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump",
-        "jupiter": "https://jup.ag/swap/SOL-BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump",
-        "pumpfun": "https://pump.fun/coin/BSsmLA6UN8fzJ8qUkV4KwC5LxR7ab3TaUtcwvAyJpump"
       },
       "lastUpdated": "2026-11-25T01:53:06.087Z"
     }
