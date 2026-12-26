@@ -2,6 +2,71 @@
   "version": 1,
   "calls": [
     {
+      "id": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump-1798245171363",
+      "chain": "solana",
+      "address": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+      "name": "Help Somebody",
+      "symbol": "wobbles",
+      "dex": "pumpswap",
+      "pairAddress": "8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ZgUxpjnDbLzYvOhj?width=800&height=800&quality=95&format=auto",
+      "calledAt": "2026-12-26T00:32:51.363Z",
+      "score": 71,
+      "priceAtCall": 0.00009943,
+      "mcAtCall": 99433,
+      "fdvAtCall": 99433,
+      "liquidity": 21187.14,
+      "volume24h": 1117307.02,
+      "volume1h": 50244.75,
+      "change": {
+        "m5": 1.67,
+        "h1": -6.67,
+        "h6": -37.74,
+        "h24": 43.07
+      },
+      "buysH1": 18885,
+      "sellsH1": 2224,
+      "ageMsAtCall": 22952363,
+      "pairCreatedAt": "2026-12-25T18:10:19.000Z",
+      "links": {
+        "dexscreener": "https://dexscreener.com/solana/8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR",
+        "solscan": "https://solscan.io/token/49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+        "birdeye": "https://birdeye.so/token/49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump?chain=solana",
+        "photon": "https://photon-sol.tinyastro.io/en/lp/8AQGNc6kWFnBGTG4FSgrrwL5UitKeBoc4AHKBVvyZuyR",
+        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+        "jupiter": "https://jup.ag/swap/SOL-49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+        "pumpfun": "https://pump.fun/coin/49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump"
+      },
+      "safety": {
+        "mintRevoked": true,
+        "freezeRevoked": true,
+        "lpLockedPct": 100,
+        "top10Pct": 7.9,
+        "insiderPct": 0,
+        "creatorPct": 0,
+        "holders": 10213,
+        "rugcheckScore": 1,
+        "risks": [],
+        "source": "rugcheck+rpc"
+      },
+      "uniqueBuyersH1": 5465,
+      "currentPrice": 0.00009943,
+      "currentMc": 99433,
+      "currentLiquidity": 21187.14,
+      "currentMultiple": 1,
+      "athPrice": 0.00009943,
+      "athMc": 99433,
+      "athMultiple": 1,
+      "athAt": "2026-12-26T00:32:51.363Z",
+      "status": "active",
+      "milestonesHit": [],
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
+      "tg": {
+        "posted": false,
+        "messageId": null
+      }
+    },
+    {
       "id": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump-1798230994654",
       "chain": "solana",
       "address": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
@@ -52,17 +117,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 2030,
-      "currentPrice": 0.000225,
-      "currentMc": 224546,
-      "currentLiquidity": 33851.79,
-      "currentMultiple": 1,
+      "currentPrice": 0.0001763,
+      "currentMc": 175974,
+      "currentLiquidity": 31163.53,
+      "currentMultiple": 0.7836,
       "athPrice": 0.000225,
       "athMc": 224546,
       "athMultiple": 1,
       "athAt": "2026-12-25T20:36:34.654Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -117,17 +182,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 301,
-      "currentPrice": 0.0002031,
-      "currentMc": 193972,
-      "currentLiquidity": 44189.93,
-      "currentMultiple": 0.5204,
+      "currentPrice": 0.0002272,
+      "currentMc": 216953,
+      "currentLiquidity": 47146.66,
+      "currentMultiple": 0.5821,
       "athPrice": 0.0003903,
       "athMc": 372706,
       "athMultiple": 1,
       "athAt": "2026-12-25T15:14:45.991Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -182,17 +247,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 8482,
-      "currentPrice": 0.0005105,
-      "currentMc": 510450,
-      "currentLiquidity": 50490.35,
-      "currentMultiple": 1.1679,
+      "currentPrice": 0.0003909,
+      "currentMc": 390914,
+      "currentLiquidity": 45527.19,
+      "currentMultiple": 0.8943,
       "athPrice": 0.0005105,
       "athMc": 510450,
       "athMultiple": 1.1679,
       "athAt": "2026-12-25T20:36:34.654Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -247,17 +312,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 806,
-      "currentPrice": 0.0001115,
-      "currentMc": 111378,
-      "currentLiquidity": 24933.24,
-      "currentMultiple": 0.5819,
+      "currentPrice": 0.00006833,
+      "currentMc": 68213,
+      "currentLiquidity": 19654.58,
+      "currentMultiple": 0.3566,
       "athPrice": 0.0001916,
       "athMc": 191257,
       "athMultiple": 1,
       "athAt": "2026-12-25T07:43:17.122Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -312,17 +377,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 56,
-      "currentPrice": 0.00004453,
-      "currentMc": 44534,
-      "currentLiquidity": 14370.39,
-      "currentMultiple": 0.3531,
+      "currentPrice": 0.0000693,
+      "currentMc": 69305,
+      "currentLiquidity": 17976.63,
+      "currentMultiple": 0.5496,
       "athPrice": 0.0001261,
       "athMc": 126151,
       "athMultiple": 1,
       "athAt": "2026-12-25T01:12:58.860Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -377,17 +442,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 190,
-      "currentPrice": 0.00168,
-      "currentMc": 1680180,
-      "currentLiquidity": 119368.3,
-      "currentMultiple": 0.7314,
+      "currentPrice": 0.001473,
+      "currentMc": 1473508,
+      "currentLiquidity": 112220.91,
+      "currentMultiple": 0.6413,
       "athPrice": 0.002297,
       "athMc": 2297273,
       "athMultiple": 1,
       "athAt": "2026-12-25T01:12:58.860Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -442,17 +507,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 682,
-      "currentPrice": 0.000005495,
-      "currentMc": 5495,
-      "currentLiquidity": 5193.2,
-      "currentMultiple": 0.0594,
+      "currentPrice": 0.000005443,
+      "currentMc": 5443,
+      "currentLiquidity": 5180.71,
+      "currentMultiple": 0.0589,
       "athPrice": 0.00009244,
       "athMc": 92446,
       "athMultiple": 1,
       "athAt": "2026-12-24T08:38:15.948Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -508,17 +573,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 342,
-      "currentPrice": 0.0007286,
-      "currentMc": 727469,
-      "currentLiquidity": 106984.77,
-      "currentMultiple": 1.1746,
+      "currentPrice": 0.0008684,
+      "currentMc": 867038,
+      "currentLiquidity": 118973.66,
+      "currentMultiple": 1.4,
       "athPrice": 0.001008,
       "athMc": 1007008,
       "athMultiple": 1.625,
       "athAt": "2026-12-25T01:12:58.860Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -573,17 +638,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 243,
-      "currentPrice": 0.00009795,
-      "currentMc": 97647,
-      "currentLiquidity": 22854.06,
-      "currentMultiple": 0.6539,
+      "currentPrice": 0.00006826,
+      "currentMc": 68053,
+      "currentLiquidity": 18987.75,
+      "currentMultiple": 0.4557,
       "athPrice": 0.0002119,
       "athMc": 211304,
       "athMultiple": 1.4146,
       "athAt": "2026-12-24T15:55:11.209Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -648,7 +713,7 @@
       "athAt": "2026-12-23T21:48:21.384Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -704,17 +769,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 1425,
-      "currentPrice": 0.000001398,
-      "currentMc": 1397,
-      "currentLiquidity": 1629.7,
-      "currentMultiple": 0.011,
+      "currentPrice": 0.000001419,
+      "currentMc": 1417,
+      "currentLiquidity": 1656.23,
+      "currentMultiple": 0.0112,
       "athPrice": 0.000127,
       "athMc": 126947,
       "athMultiple": 1,
       "athAt": "2026-12-23T21:48:21.384Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T01:12:58.860Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -770,17 +835,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 362,
-      "currentPrice": 0.00003141,
-      "currentMc": 31354,
-      "currentLiquidity": 13291.5,
-      "currentMultiple": 0.0877,
+      "currentPrice": 0.0000296,
+      "currentMc": 29543,
+      "currentLiquidity": 12943.86,
+      "currentMultiple": 0.0826,
       "athPrice": 0.0003582,
       "athMc": 357567,
       "athMultiple": 1,
       "athAt": "2026-12-23T16:50:56.428Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -836,17 +901,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 321,
-      "currentPrice": 0.0002383,
-      "currentMc": 238145,
-      "currentLiquidity": 36367.8,
-      "currentMultiple": 1.7034,
+      "currentPrice": 0.0001816,
+      "currentMc": 181431,
+      "currentLiquidity": 32629.65,
+      "currentMultiple": 1.2981,
       "athPrice": 0.0002405,
       "athMc": 240310,
       "athMultiple": 1.7191,
       "athAt": "2026-12-24T20:59:57.926Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -901,9 +966,9 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 5707,
-      "currentPrice": 0.000001265,
+      "currentPrice": 0.000001266,
       "currentMc": 1266,
-      "currentLiquidity": 1367.46,
+      "currentLiquidity": 1367.98,
       "currentMultiple": 0.0039,
       "athPrice": 0.0003257,
       "athMc": 325702,
@@ -911,7 +976,7 @@
       "athAt": "2026-12-23T09:31:23.038Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -967,17 +1032,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 990,
-      "currentPrice": 0.0002257,
-      "currentMc": 225415,
-      "currentLiquidity": 35110.07,
-      "currentMultiple": 0.539,
+      "currentPrice": 0.000293,
+      "currentMc": 292589,
+      "currentLiquidity": 40262.99,
+      "currentMultiple": 0.6998,
       "athPrice": 0.0004187,
       "athMc": 418151,
       "athMultiple": 1,
       "athAt": "2026-12-23T09:31:23.038Z",
       "status": "active",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1032,10 +1097,10 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 849,
-      "currentPrice": 0.00001319,
-      "currentMc": 13192,
-      "currentLiquidity": 7857.6,
-      "currentMultiple": 0.1026,
+      "currentPrice": 0.00001046,
+      "currentMc": 10467,
+      "currentLiquidity": 6897.65,
+      "currentMultiple": 0.0814,
       "athPrice": 0.0002673,
       "athMc": 267365,
       "athMultiple": 2.0802,
@@ -1044,7 +1109,7 @@
       "milestonesHit": [
         2
       ],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1100,10 +1165,10 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 310,
-      "currentPrice": 0.000257,
-      "currentMc": 256716,
-      "currentLiquidity": 39259.01,
-      "currentMultiple": 2.6113,
+      "currentPrice": 0.0002797,
+      "currentMc": 279461,
+      "currentLiquidity": 41194.93,
+      "currentMultiple": 2.8419,
       "athPrice": 0.0007483,
       "athMc": 747454,
       "athMultiple": 7.6031,
@@ -1114,7 +1179,7 @@
         3,
         5
       ],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1179,7 +1244,7 @@
       "athAt": "2026-12-22T17:43:38.283Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1235,17 +1300,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 67,
-      "currentPrice": 0.000001763,
-      "currentMc": 1761,
-      "currentLiquidity": 1711.3,
-      "currentMultiple": 0.0144,
+      "currentPrice": 0.000001693,
+      "currentMc": 1691,
+      "currentLiquidity": 1657.21,
+      "currentMultiple": 0.0138,
       "athPrice": 0.0001227,
       "athMc": 122533,
       "athMultiple": 1,
       "athAt": "2026-12-22T17:43:38.283Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1301,10 +1366,10 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 225,
-      "currentPrice": 0.0001703,
-      "currentMc": 170082,
-      "currentLiquidity": 33051.48,
-      "currentMultiple": 1.0321,
+      "currentPrice": 0.0001409,
+      "currentMc": 140746,
+      "currentLiquidity": 30082.35,
+      "currentMultiple": 0.8539,
       "athPrice": 0.0004204,
       "athMc": 419861,
       "athMultiple": 2.5479,
@@ -1313,7 +1378,7 @@
       "milestonesHit": [
         2
       ],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1368,17 +1433,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 396,
-      "currentPrice": 0.00001346,
-      "currentMc": 13433,
-      "currentLiquidity": 7667.4,
-      "currentMultiple": 0.0812,
+      "currentPrice": 0.00001571,
+      "currentMc": 15685,
+      "currentLiquidity": 8394.86,
+      "currentMultiple": 0.0948,
       "athPrice": 0.0001657,
       "athMc": 165432,
       "athMultiple": 1,
       "athAt": "2026-12-21T15:57:24.343Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1434,17 +1499,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 629,
-      "currentPrice": 0.00002312,
-      "currentMc": 23128,
-      "currentLiquidity": 11141.53,
-      "currentMultiple": 0.1437,
+      "currentPrice": 0.00002494,
+      "currentMc": 24942,
+      "currentLiquidity": 11644.99,
+      "currentMultiple": 0.155,
       "athPrice": 0.0001609,
       "athMc": 160953,
       "athMultiple": 1,
       "athAt": "2026-12-21T00:45:29.588Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1502,17 +1567,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 287,
-      "currentPrice": 0.00006793,
-      "currentMc": 67822,
-      "currentLiquidity": 23302.31,
-      "currentMultiple": 0.3053,
+      "currentPrice": 0.0001301,
+      "currentMc": 129899,
+      "currentLiquidity": 33253.89,
+      "currentMultiple": 0.5847,
       "athPrice": 0.0002225,
       "athMc": 222212,
       "athMultiple": 1,
       "athAt": "2026-12-20T21:45:02.498Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1568,17 +1633,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 473,
-      "currentPrice": 0.000005681,
-      "currentMc": 5682,
-      "currentLiquidity": 5332.84,
-      "currentMultiple": 0.0245,
+      "currentPrice": 0.000004173,
+      "currentMc": 4173,
+      "currentLiquidity": 4588.03,
+      "currentMultiple": 0.018,
       "athPrice": 0.0002315,
       "athMc": 231553,
       "athMultiple": 1,
       "athAt": "2026-12-20T18:16:22.283Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1634,17 +1699,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 470,
-      "currentPrice": 0.000004275,
-      "currentMc": 4147,
-      "currentLiquidity": 4383.76,
-      "currentMultiple": 0.0272,
+      "currentPrice": 0.000004211,
+      "currentMc": 4085,
+      "currentLiquidity": 4364.94,
+      "currentMultiple": 0.0268,
       "athPrice": 0.0001574,
       "athMc": 152750,
       "athMultiple": 1,
       "athAt": "2026-12-20T18:16:22.283Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1766,17 +1831,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 924,
-      "currentPrice": 0.00007481,
-      "currentMc": 74655,
-      "currentLiquidity": 22126.85,
-      "currentMultiple": 0.4354,
+      "currentPrice": 0.00007682,
+      "currentMc": 76667,
+      "currentLiquidity": 22603.59,
+      "currentMultiple": 0.4471,
       "athPrice": 0.0003243,
       "athMc": 323702,
       "athMultiple": 1.8877,
       "athAt": "2026-12-19T23:16:53.355Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1832,10 +1897,10 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 2252,
-      "currentPrice": 0.0004197,
-      "currentMc": 419707,
-      "currentLiquidity": 55285.21,
-      "currentMultiple": 1.1246,
+      "currentPrice": 0.0005133,
+      "currentMc": 513348,
+      "currentLiquidity": 61514.81,
+      "currentMultiple": 1.3754,
       "athPrice": 0.001028,
       "athMc": 1028196,
       "athMultiple": 2.7546,
@@ -1844,7 +1909,7 @@
       "milestonesHit": [
         2
       ],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1899,10 +1964,10 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 148,
-      "currentPrice": 0.0001969,
-      "currentMc": 196902,
-      "currentLiquidity": 33245.51,
-      "currentMultiple": 1.0036,
+      "currentPrice": 0.0001769,
+      "currentMc": 176947,
+      "currentLiquidity": 31597.45,
+      "currentMultiple": 0.9016,
       "athPrice": 0.0004896,
       "athMc": 489618,
       "athMultiple": 2.4954,
@@ -1911,7 +1976,7 @@
       "milestonesHit": [
         2
       ],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -1966,17 +2031,17 @@
         "source": "rugcheck+rpc"
       },
       "uniqueBuyersH1": 370,
-      "currentPrice": 0.00001373,
-      "currentMc": 13708,
-      "currentLiquidity": 8567.32,
-      "currentMultiple": 0.0736,
+      "currentPrice": 0.00001357,
+      "currentMc": 13549,
+      "currentLiquidity": 8533.13,
+      "currentMultiple": 0.0727,
       "athPrice": 0.0002728,
       "athMc": 272411,
       "athMultiple": 1.462,
       "athAt": "2026-12-20T14:02:21.550Z",
       "status": "rugged",
       "milestonesHit": [],
-      "lastUpdated": "2026-12-25T20:36:34.654Z",
+      "lastUpdated": "2026-12-26T00:32:51.363Z",
       "tg": {
         "posted": false,
         "messageId": null
@@ -6560,72 +6625,6 @@
         "messageId": null
       },
       "ruggedAt": "2026-11-21T15:30:23.514Z"
-    },
-    {
-      "id": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx-1795220363327",
-      "chain": "solana",
-      "address": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
-      "name": "BANDANA CAT",
-      "symbol": "BANDANA",
-      "dex": "raydium",
-      "pairAddress": "Fi1SEETAL1cKYUfCHZDowLxZnjPBZ7sv7hboiUrWGUHt",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/Q_AyJNeGvDzC8czK?width=800&height=800&quality=95&format=auto",
-      "calledAt": "2026-11-21T00:19:23.327Z",
-      "score": 78,
-      "priceAtCall": 0.0002421,
-      "mcAtCall": 242129,
-      "fdvAtCall": 242129,
-      "liquidity": 34412.73,
-      "volume24h": 566197.23,
-      "volume1h": 343911.45,
-      "change": {
-        "m5": 6.17,
-        "h1": 48.21,
-        "h6": 711,
-        "h24": 711
-      },
-      "buysH1": 4616,
-      "sellsH1": 3238,
-      "ageMsAtCall": 6504327,
-      "pairCreatedAt": "2026-11-20T22:30:59.000Z",
-      "links": {
-        "dexscreener": "https://dexscreener.com/solana/Fi1SEETAL1cKYUfCHZDowLxZnjPBZ7sv7hboiUrWGUHt",
-        "solscan": "https://solscan.io/token/2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
-        "birdeye": "https://birdeye.so/token/2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx?chain=solana",
-        "photon": "https://photon-sol.tinyastro.io/en/lp/Fi1SEETAL1cKYUfCHZDowLxZnjPBZ7sv7hboiUrWGUHt",
-        "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
-        "jupiter": "https://jup.ag/swap/SOL-2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx",
-        "pumpfun": null
-      },
-      "safety": {
-        "mintRevoked": true,
-        "freezeRevoked": true,
-        "lpLockedPct": 100,
-        "top10Pct": 20,
-        "insiderPct": 0,
-        "creatorPct": 0,
-        "holders": 2091,
-        "rugcheckScore": 1,
-        "risks": [],
-        "source": "rugcheck+rpc"
-      },
-      "uniqueBuyersH1": 1148,
-      "currentPrice": 0.00002102,
-      "currentMc": 21022,
-      "currentLiquidity": 10230.2,
-      "currentMultiple": 0.0868,
-      "athPrice": 0.0003692,
-      "athMc": 369201,
-      "athMultiple": 1.525,
-      "athAt": "2026-11-22T01:12:08.342Z",
-      "status": "rugged",
-      "milestonesHit": [],
-      "lastUpdated": "2026-11-27T22:03:31.355Z",
-      "tg": {
-        "posted": false,
-        "messageId": null
-      },
-      "ruggedAt": "2026-11-24T17:54:58.724Z"
     }
   ],
   "seen": {
@@ -6711,8 +6710,9 @@
     "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798184597122,
     "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": 1798184597122,
     "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798211685991,
-    "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798230994654
+    "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798230994654,
+    "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798245171363
   },
   "lastRecapAt": "2026-10-24T13:39:24.825Z",
-  "lastRunAt": "2026-12-25T20:36:34.654Z"
+  "lastRunAt": "2026-12-26T00:32:51.363Z"
 }
