@@ -1,102 +1,134 @@
 {
-  "updatedAt": "2027-01-02T06:56:27.059Z",
+  "updatedAt": "2027-01-02T14:16:14.742Z",
   "source": "engine",
   "hot": [
     {
-      "address": "6gjikntszW2PrBFv4uwXbJvGsGLn71vMij1njRdaEvfZ",
-      "pairAddress": "6mpQ1CqghFEeTFSTXBqAHjHZFjikDQ8J2FDN8dgnuxoK",
-      "name": "self-replicating faucet",
-      "symbol": "faucet",
+      "address": "BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump",
+      "pairAddress": "FVQz5doguBhpS1K6jpYKcCfQU72xdiueZNWkMUNu9Hu3",
+      "name": "everything is code",
+      "symbol": "code",
       "dex": "pumpswap",
-      "imageUrl": null,
-      "pairCreatedAt": 1798872864000,
-      "mc": 14847,
-      "liq": 25122.78,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/0cj6eFXr3JC_D8ZR?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798897921000,
+      "mc": 50843,
+      "liq": 13534.96,
       "ch": {
-        "m5": 19.93,
-        "h1": 19.93,
-        "h24": 19.93
+        "m5": -0.38,
+        "h1": 113,
+        "h24": 113
       },
       "vol": {
-        "m5": 3112.91,
-        "h1": 3112.91,
-        "h24": 3112.91
+        "m5": 17798.3,
+        "h1": 60919.29,
+        "h24": 60919.29
       },
       "txns": {
         "m5": {
-          "b": 34,
-          "s": 15
+          "b": 1290,
+          "s": 756
         },
         "h1": {
-          "b": 34,
-          "s": 15
+          "b": 3993,
+          "s": 2324
+        }
+      },
+      "heat": 91
+    },
+    {
+      "address": "BG76hHKSRCZYFsWJoJfKqnf8nwfiod6usRwHFRRHgkbM",
+      "pairAddress": "HpDWk74Qf1KaNyRGG4Fc6dd2zJtUbH1VKR7wVYxG8Ssx",
+      "name": "best shot taken in 2026.",
+      "symbol": "best shot",
+      "dex": "pumpswap",
+      "imageUrl": null,
+      "pairCreatedAt": 1798899300000,
+      "mc": 47081,
+      "liq": 86798.82,
+      "ch": {
+        "m5": 15.86,
+        "h1": 15.86,
+        "h24": 15.86
+      },
+      "vol": {
+        "m5": 27528.63,
+        "h1": 27528.63,
+        "h24": 27528.63
+      },
+      "txns": {
+        "m5": {
+          "b": 137,
+          "s": 39
+        },
+        "h1": {
+          "b": 137,
+          "s": 39
+        }
+      },
+      "heat": 86
+    },
+    {
+      "address": "MyodRi5C4NNXS3Zv4UuErn1cvjgC7hDWzTbXTJDgcxC",
+      "pairAddress": "Aj3N5MecLsoAmNj9assaDF3VhH8KPM8d5bRADbKA2h5J",
+      "name": "XGames",
+      "symbol": "XGames",
+      "dex": "pumpswap",
+      "imageUrl": null,
+      "pairCreatedAt": 1798899299000,
+      "mc": 37304,
+      "liq": 66629.62,
+      "ch": {
+        "m5": 22.14,
+        "h1": 22.14,
+        "h24": 22.14
+      },
+      "vol": {
+        "m5": 26491.39,
+        "h1": 26491.39,
+        "h24": 26491.39
+      },
+      "txns": {
+        "m5": {
+          "b": 71,
+          "s": 21
+        },
+        "h1": {
+          "b": 71,
+          "s": 21
+        }
+      },
+      "heat": 84
+    },
+    {
+      "address": "2xU6xTAnWTNG7eg3zyjCR5sWnbF2STQwYJYiTMhgt6jG",
+      "pairAddress": "F2wmUYa5nfyQCat19EEdUGGbw1jZjtiz1cNJvSPZvSR2",
+      "name": "Afterlight",
+      "symbol": "AFTERLIGHT",
+      "dex": "pumpswap",
+      "imageUrl": null,
+      "pairCreatedAt": 1798899337000,
+      "mc": 7780,
+      "liq": 13320.44,
+      "ch": {
+        "m5": 27.93,
+        "h1": 27.93,
+        "h24": 27.93
+      },
+      "vol": {
+        "m5": 17212.27,
+        "h1": 17212.27,
+        "h24": 17212.27
+      },
+      "txns": {
+        "m5": {
+          "b": 69,
+          "s": 53
+        },
+        "h1": {
+          "b": 69,
+          "s": 53
         }
       },
       "heat": 77
-    },
-    {
-      "address": "U8wsT6Gzyj2uNmWmxzHkCXD11rq2dmWqpXdoXGWpump",
-      "pairAddress": "FqzxcumuFnYbrZtC2TsefEW8xtMgr7BTos39DoawnuuV",
-      "name": "War News Network",
-      "symbol": "WNN",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/dbIOO4rF-hFs3g4W?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798872544000,
-      "mc": 6298,
-      "liq": 4246.46,
-      "ch": {
-        "m5": 66.06,
-        "h1": -73.85,
-        "h24": -73.85
-      },
-      "vol": {
-        "m5": 5711.72,
-        "h1": 33083.97,
-        "h24": 33083.97
-      },
-      "txns": {
-        "m5": {
-          "b": 156,
-          "s": 158
-        },
-        "h1": {
-          "b": 775,
-          "s": 668
-        }
-      },
-      "heat": 76
-    },
-    {
-      "address": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
-      "pairAddress": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
-      "name": "Kintara",
-      "symbol": "KINS",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/L96xtZP0Z_tkSjJZ?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1779472043000,
-      "mc": 1582541,
-      "liq": 161891.37,
-      "ch": {
-        "m5": -4.63,
-        "h1": -24.03,
-        "h24": 66.85
-      },
-      "vol": {
-        "m5": 15714.19,
-        "h1": 66271.47,
-        "h24": 1609084.85
-      },
-      "txns": {
-        "m5": {
-          "b": 107,
-          "s": 28
-        },
-        "h1": {
-          "b": 1103,
-          "s": 297
-        }
-      },
-      "heat": 74
     },
     {
       "address": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
@@ -106,349 +138,317 @@
       "dex": "pumpswap",
       "imageUrl": "https://cdn.dexscreener.com/cms/images/hQbaDKxPguXaP3_J?width=800&height=800&quality=95&format=auto",
       "pairCreatedAt": 1798867764000,
-      "mc": 112180,
-      "liq": 22058.16,
+      "mc": 172160,
+      "liq": 28171.08,
       "ch": {
-        "m5": -17.22,
-        "h1": 148,
-        "h24": 398
+        "m5": -6.28,
+        "h1": 225,
+        "h24": 664
       },
       "vol": {
-        "m5": 17363.07,
-        "h1": 295199.89,
-        "h24": 524244
+        "m5": 24874.84,
+        "h1": 130559.65,
+        "h24": 868749.95
       },
       "txns": {
         "m5": {
-          "b": 218,
-          "s": 345
+          "b": 347,
+          "s": 373
         },
         "h1": {
-          "b": 6113,
-          "s": 6642
+          "b": 1615,
+          "s": 1943
+        }
+      },
+      "heat": 75
+    },
+    {
+      "address": "HUSEj4A6HxLfBjGBqNFtVRgTjwFwj5VgDAnoc4iFfrag",
+      "pairAddress": "7z9Lu6Ea7wm6GBpycd6uvCF8m37xRq159HPN9GgeB6KL",
+      "name": "Frag Studio",
+      "symbol": "FRAG",
+      "dex": "raydium",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/KjygBUOAOSAdqHvm?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798898057000,
+      "mc": 10822,
+      "liq": 6710.8,
+      "ch": {
+        "m5": 57.62,
+        "h1": -52.68,
+        "h24": -52.68
+      },
+      "vol": {
+        "m5": 3686.53,
+        "h1": 24133.9,
+        "h24": 24133.9
+      },
+      "txns": {
+        "m5": {
+          "b": 57,
+          "s": 49
+        },
+        "h1": {
+          "b": 428,
+          "s": 330
+        }
+      },
+      "heat": 73
+    },
+    {
+      "address": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+      "pairAddress": "7KeRRds3fXgVfTzQh93v5nLewTCmeh4MLqqcCs38r54w",
+      "name": "XGames",
+      "symbol": "XGames",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/Extkz-1Tll6lM9x-?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798896619000,
+      "mc": 143931,
+      "liq": 32736.21,
+      "ch": {
+        "m5": -7.14,
+        "h1": 229,
+        "h24": 229
+      },
+      "vol": {
+        "m5": 36487.71,
+        "h1": 511307.62,
+        "h24": 511307.62
+      },
+      "txns": {
+        "m5": {
+          "b": 633,
+          "s": 446
+        },
+        "h1": {
+          "b": 6663,
+          "s": 5530
+        }
+      },
+      "heat": 73
+    },
+    {
+      "address": "2hgDtLn2vZ9uDPQiHqqmeXVNAXtmJqY9zpvzfPXdpump",
+      "pairAddress": "2sh1o5NfPtjRUDnefgZ42mfiCKxwTkp511A9bNRDqzvQ",
+      "name": "Magic Carpet Flight",
+      "symbol": "MCF",
+      "dex": "pumpswap",
+      "imageUrl": null,
+      "pairCreatedAt": 1798899316000,
+      "mc": 23630,
+      "liq": 8744.88,
+      "ch": {
+        "m5": -0.26,
+        "h1": -0.26,
+        "h24": -0.26
+      },
+      "vol": {
+        "m5": 1100.7,
+        "h1": 1100.7,
+        "h24": 1100.7
+      },
+      "txns": {
+        "m5": {
+          "b": 28,
+          "s": 24
+        },
+        "h1": {
+          "b": 28,
+          "s": 24
         }
       },
       "heat": 67
     },
     {
-      "address": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-      "pairAddress": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
-      "name": "The Willow Tree",
-      "symbol": "Willow",
+      "address": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+      "pairAddress": "7iTuk7JjEkS1JPBGeyc1JojqNdDCf3wbbKVLW3mVtSoM",
+      "name": "Greg",
+      "symbol": "Greg",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/GghT534BPkYBds-S?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798861735000,
-      "mc": 280560,
-      "liq": 36063.49,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/uQCXLVefBO9J9QcX?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798877570000,
+      "mc": 261231,
+      "liq": 35671.39,
       "ch": {
-        "m5": -17.01,
-        "h1": 104,
-        "h24": 1096
+        "m5": -5.92,
+        "h1": -11.39,
+        "h24": 1080
       },
       "vol": {
-        "m5": 14230.2,
-        "h1": 283512.92,
-        "h24": 1028084.77
+        "m5": 12897.62,
+        "h1": 195205.05,
+        "h24": 1263095.95
       },
       "txns": {
         "m5": {
-          "b": 201,
-          "s": 203
+          "b": 160,
+          "s": 187
         },
         "h1": {
-          "b": 3825,
-          "s": 4215
+          "b": 2534,
+          "s": 2928
         }
       },
-      "heat": 66
+      "heat": 64
     },
     {
-      "address": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
-      "pairAddress": "Bjsc512LY6ZAhUNZ5M5jeAnkp1Ba6ZeAByi84kiqkYJE",
-      "name": "Infinite Pump Glitch",
-      "symbol": "IPG",
+      "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "pairAddress": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "name": "TROLL",
+      "symbol": "TROLL",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/hK3rwnG3P17Pkhuy?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798871497000,
-      "mc": 15707,
-      "liq": 7326.48,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/tLIgpz8Fa_O1THOX?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1745173826000,
+      "mc": 26230226,
+      "liq": 1834291.35,
       "ch": {
-        "m5": 31.77,
-        "h1": -34.43,
-        "h24": -34.43
+        "m5": -0.28,
+        "h1": -1.07,
+        "h24": -8.94
       },
       "vol": {
-        "m5": 5627.07,
-        "h1": 155491.68,
-        "h24": 155491.68
+        "m5": 3537.85,
+        "h1": 8830.17,
+        "h24": 538229.11
       },
       "txns": {
         "m5": {
-          "b": 145,
-          "s": 122
+          "b": 7,
+          "s": 16
         },
         "h1": {
-          "b": 3742,
-          "s": 3705
-        }
-      },
-      "heat": 65
-    },
-    {
-      "address": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "pairAddress": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-      "name": "AI News Network",
-      "symbol": "AINN",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798605950000,
-      "mc": 1893564,
-      "liq": 118148.94,
-      "ch": {
-        "m5": -0.55,
-        "h1": 36.86,
-        "h24": 97.34
-      },
-      "vol": {
-        "m5": 10034.37,
-        "h1": 256553.91,
-        "h24": 1233327.09
-      },
-      "txns": {
-        "m5": {
-          "b": 78,
-          "s": 91
-        },
-        "h1": {
-          "b": 1350,
-          "s": 1691
+          "b": 209,
+          "s": 28
         }
       },
       "heat": 63
     },
     {
-      "address": "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump",
-      "pairAddress": "7Gr3cPmGkcS31NtLwJSReHq7n85LPuXPrUAdM2ewRxcr",
-      "name": "Normie",
-      "symbol": "Normie",
+      "address": "BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc",
+      "pairAddress": "F4FVdBcVYqcDPoTETUWKSCkB7R8a5BSueHaurJEwrrzr",
+      "name": "Bask",
+      "symbol": "BASK",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/4Bpbu2qMDkxrVvyE?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798865836000,
-      "mc": 13896,
-      "liq": 6826.51,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/AlMwZ1YGfBK4Zllw?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798893794000,
+      "mc": 42380,
+      "liq": 12433.75,
       "ch": {
-        "m5": 30.84,
-        "h1": -79.4,
-        "h24": -39.02
+        "m5": 5.94,
+        "h1": -5.09,
+        "h24": 84.41
       },
       "vol": {
-        "m5": 2442.97,
-        "h1": 68435.85,
-        "h24": 377360.4
+        "m5": 5882.26,
+        "h1": 100125.98,
+        "h24": 180171.85
       },
       "txns": {
         "m5": {
-          "b": 35,
-          "s": 27
+          "b": 82,
+          "s": 156
         },
         "h1": {
-          "b": 1396,
-          "s": 1436
+          "b": 1980,
+          "s": 2740
         }
       },
       "heat": 62
     },
     {
-      "address": "HCwqDATns3x55XPuvPMR5bDosvkLX1LzLzkRqacupump",
-      "pairAddress": "4iJnUvMpgcTRb2hBHJtejmXWppzRxrkfenGFMk41ZcYg",
-      "name": "Clones",
-      "symbol": "CLONE",
+      "address": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump",
+      "pairAddress": "GU6Jy7A13qujbXeEBfJbuHx7mQbxhHVdUoyWhGgtHic",
+      "name": "Bool",
+      "symbol": "Bool",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/NKIrY9VFH_EQb0dR?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798865396000,
-      "mc": 9753,
-      "liq": 5348.94,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/kvTbOBk1dCxgn00g?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798887710000,
+      "mc": 25073,
+      "liq": 9972.44,
       "ch": {
-        "m5": 4.67,
-        "h1": -62.27,
-        "h24": -60.4
+        "m5": -22.32,
+        "h1": -67.12,
+        "h24": -11.42
       },
       "vol": {
-        "m5": 369.39,
-        "h1": 10222.64,
-        "h24": 80136.37
+        "m5": 8760.21,
+        "h1": 95348.17,
+        "h24": 748430.37
       },
       "txns": {
         "m5": {
-          "b": 15,
-          "s": 5
+          "b": 142,
+          "s": 215
         },
         "h1": {
-          "b": 225,
-          "s": 195
+          "b": 1939,
+          "s": 2216
         }
       },
-      "heat": 50
+      "heat": 62
     },
     {
-      "address": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
-      "pairAddress": "8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9",
-      "name": "LiveWar",
-      "symbol": "LiveWar",
+      "address": "DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump",
+      "pairAddress": "G6JhJxgnUqi9eERt3KEZW11A6wp5ocfgKL2pqFCWkrce",
+      "name": "Darwin",
+      "symbol": "Darwin",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/8DEbzYLwJRthg-js?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798852555000,
-      "mc": 487412,
-      "liq": 49929.26,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/HMDJ3BvxebtfhQZx?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798895994000,
+      "mc": 4019,
+      "liq": 3081.83,
       "ch": {
-        "m5": 0.15,
-        "h1": 4.91,
-        "h24": 1808
+        "m5": -2.77,
+        "h1": -82.39,
+        "h24": -82.39
       },
       "vol": {
-        "m5": 6609.35,
-        "h1": 122008.77,
-        "h24": 2197402.72
+        "m5": 409.87,
+        "h1": 145265.44,
+        "h24": 145265.44
       },
       "txns": {
         "m5": {
-          "b": 138,
-          "s": 109
+          "b": 8,
+          "s": 26
         },
         "h1": {
-          "b": 1604,
-          "s": 1671
+          "b": 3276,
+          "s": 3560
         }
       },
-      "heat": 49
+      "heat": 60
     },
     {
-      "address": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
-      "pairAddress": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
-      "name": "SX3protocol",
-      "symbol": "SX3",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/R3J6nplqIZufKg8x?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798826537000,
-      "mc": 202277,
-      "liq": 28665.22,
-      "ch": {
-        "m5": -0.33,
-        "h1": -3.76,
-        "h24": 684
-      },
-      "vol": {
-        "m5": 741.52,
-        "h1": 12542.44,
-        "h24": 507064.88
-      },
-      "txns": {
-        "m5": {
-          "b": 35,
-          "s": 17
-        },
-        "h1": {
-          "b": 462,
-          "s": 228
-        }
-      },
-      "heat": 46
-    },
-    {
-      "address": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-      "pairAddress": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-      "name": "leanboy",
-      "symbol": "LEANBOY",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/OO43wXYUfoS4B-4M?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798730468000,
-      "mc": 211744,
-      "liq": 36596.8,
-      "ch": {
-        "m5": -2.35,
-        "h1": 6.66,
-        "h24": -66.94
-      },
-      "vol": {
-        "m5": 4437.98,
-        "h1": 39958.4,
-        "h24": 1061318.89
-      },
-      "txns": {
-        "m5": {
-          "b": 28,
-          "s": 60
-        },
-        "h1": {
-          "b": 366,
-          "s": 480
-        }
-      },
-      "heat": 43
-    },
-    {
-      "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "pairAddress": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-      "name": "ZOGE",
-      "symbol": "ZOGE",
+      "address": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "pairAddress": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
+      "name": "Comedian",
+      "symbol": "Ban",
       "dex": "raydium",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1796682663000,
-      "mc": 1610362,
-      "liq": 94396.54,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/OR8mQueXtk06dMdG?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1729868393000,
+      "mc": 119934584,
+      "liq": 2993868.59,
       "ch": {
-        "m5": -0.45,
-        "h1": 1.76,
-        "h24": -20.84
+        "m5": -0.78,
+        "h1": -9.47,
+        "h24": 8.16
       },
       "vol": {
-        "m5": 53.55,
-        "h1": 1254.82,
-        "h24": 68384.76
+        "m5": 82633.94,
+        "h1": 1024723.64,
+        "h24": 15039349.21
       },
       "txns": {
         "m5": {
-          "b": 73,
-          "s": 23
+          "b": 143,
+          "s": 111
         },
         "h1": {
-          "b": 914,
-          "s": 240
+          "b": 1630,
+          "s": 1589
         }
       },
-      "heat": 42
-    },
-    {
-      "address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
-      "pairAddress": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
-      "name": "DIABLO by Grok5",
-      "symbol": "DIABLO",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/TNnrDPAYlOkv9kfD?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798806686000,
-      "mc": 241643,
-      "liq": 46585.26,
-      "ch": {
-        "m5": 4.84,
-        "h1": 12.07,
-        "h24": 440
-      },
-      "vol": {
-        "m5": 2315.86,
-        "h1": 23753.18,
-        "h24": 2422221.38
-      },
-      "txns": {
-        "m5": {
-          "b": 17,
-          "s": 24
-        },
-        "h1": {
-          "b": 292,
-          "s": 260
-        }
-      },
-      "heat": 41
+      "heat": 59
     },
     {
       "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -459,220 +459,92 @@
       "imageUrl": "https://cdn.dexscreener.com/cms/images/https%3A%2F%2Fcoin-images.coingecko.com%2Fcoins%2Fimages%2F102173747%2Flarge%2FHbrI04tM_400x400.jpg%3F1781237061?width=800&height=800&quality=95&format=auto",
       "pairCreatedAt": 1781279832000,
       "mc": null,
-      "liq": 2713507.26,
+      "liq": 2725884.6,
       "ch": {
-        "m5": null,
-        "h1": -0.08,
-        "h24": -1.9
+        "m5": 0.02,
+        "h1": -0.35,
+        "h24": -2.4
       },
       "vol": {
-        "m5": 1832.63,
-        "h1": 87628.51,
-        "h24": 2721305.25
+        "m5": 19359.58,
+        "h1": 373258.09,
+        "h24": 3344081.5
       },
       "txns": {
         "m5": {
-          "b": 27,
-          "s": 23
+          "b": 342,
+          "s": 219
         },
         "h1": {
-          "b": 865,
-          "s": 881
+          "b": 3882,
+          "s": 4128
         }
       },
-      "heat": 41
+      "heat": 59
     },
     {
-      "address": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
-      "pairAddress": "71GvfE8hk84paYq1syyxs9rkQcQ1FtZCk8jLw7hZcYiw",
-      "name": "Satpad",
-      "symbol": "SATP",
+      "address": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
+      "pairAddress": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
+      "name": "SX3protocol",
+      "symbol": "SX3",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/yRI4jdvjlhO3Ctgw?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798656961000,
-      "mc": 79894,
-      "liq": 23690.15,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/R3J6nplqIZufKg8x?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798826537000,
+      "mc": 206416,
+      "liq": 28979.2,
       "ch": {
-        "m5": null,
-        "h1": 41.51,
-        "h24": -19.87
+        "m5": -1.82,
+        "h1": 0.86,
+        "h24": 700
       },
       "vol": {
-        "m5": null,
-        "h1": 6138,
-        "h24": 52760.1
+        "m5": 1407.73,
+        "h1": 7208.7,
+        "h24": 555958.55
       },
       "txns": {
         "m5": {
-          "b": 0,
-          "s": 0
+          "b": 43,
+          "s": 26
         },
         "h1": {
-          "b": 40,
-          "s": 29
+          "b": 484,
+          "s": 260
         }
       },
-      "heat": 41
+      "heat": 56
     },
     {
-      "address": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-      "pairAddress": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
-      "name": "Large Meme",
-      "symbol": "LM",
+      "address": "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
+      "pairAddress": "3kcdqCUoC85124dpDnvx8Gawkv36gxUw9x9qLTyz9gjo",
+      "name": "Self-Investing Protocol",
+      "symbol": "SIP",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/W93gmwt-p91ZBsEu?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798825884000,
-      "mc": 139559,
-      "liq": 27511.69,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ftU-JrPPXhLGRTOW?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798879465000,
+      "mc": 28206,
+      "liq": 9796.41,
       "ch": {
-        "m5": 3.58,
-        "h1": 7.23,
-        "h24": 427
+        "m5": 7.63,
+        "h1": 55.94,
+        "h24": 32.44
       },
       "vol": {
-        "m5": 2139.31,
-        "h1": 17074.12,
-        "h24": 2878355.69
+        "m5": 258.3,
+        "h1": 15828.02,
+        "h24": 75445.07
       },
       "txns": {
         "m5": {
-          "b": 48,
-          "s": 49
+          "b": 5,
+          "s": 12
         },
         "h1": {
-          "b": 527,
-          "s": 652
-        }
-      },
-      "heat": 40
-    },
-    {
-      "address": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-      "pairAddress": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-      "name": "Pope Leo XIV Dog",
-      "symbol": "Max",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/y1weOMK_Soe6eJfq?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798402655000,
-      "mc": 1684089,
-      "liq": 120562.31,
-      "ch": {
-        "m5": 0.98,
-        "h1": -6.04,
-        "h24": -55.02
-      },
-      "vol": {
-        "m5": 2081.25,
-        "h1": 20916.67,
-        "h24": 1646939.57
-      },
-      "txns": {
-        "m5": {
-          "b": 17,
-          "s": 4
-        },
-        "h1": {
-          "b": 137,
-          "s": 118
-        }
-      },
-      "heat": 40
-    },
-    {
-      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-      "pairAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
-      "name": "Kamino",
-      "symbol": "KMNO",
-      "dex": "orca",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/b3b9a0026bec75db0e4ecb6e023901a812dad85d3ffa1d2ec8b3a53ca498da31?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1728555415000,
-      "mc": 113480462,
-      "liq": 1125772.49,
-      "ch": {
-        "m5": 0.19,
-        "h1": -0.42,
-        "h24": -12.04
-      },
-      "vol": {
-        "m5": 568.34,
-        "h1": 27304.06,
-        "h24": 1318637.12
-      },
-      "txns": {
-        "m5": {
-          "b": 2,
-          "s": 28
-        },
-        "h1": {
-          "b": 343,
-          "s": 214
-        }
-      },
-      "heat": 40
-    },
-    {
-      "address": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "pairAddress": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
-      "name": "Comedian",
-      "symbol": "Ban",
-      "dex": "raydium",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/OR8mQueXtk06dMdG?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1729868393000,
-      "mc": 127172437,
-      "liq": 3061930.04,
-      "ch": {
-        "m5": 1.16,
-        "h1": -0.48,
-        "h24": 29.17
-      },
-      "vol": {
-        "m5": 7437.23,
-        "h1": 182842.52,
-        "h24": 4723020.28
-      },
-      "txns": {
-        "m5": {
-          "b": 17,
-          "s": 6
-        },
-        "h1": {
-          "b": 237,
+          "b": 319,
           "s": 314
         }
       },
-      "heat": 39
-    },
-    {
-      "address": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
-      "pairAddress": "F5unn2bLmvsvYVCtgT9Qbnw2fDam1rZ1cTYHawkLN95P",
-      "name": "PRIME",
-      "symbol": "PRIME",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/uMX501HKXYhU-sAA?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798534155000,
-      "mc": 40801,
-      "liq": 12279.83,
-      "ch": {
-        "m5": 1.14,
-        "h1": -6.42,
-        "h24": 57.59
-      },
-      "vol": {
-        "m5": 50.38,
-        "h1": 1909.97,
-        "h24": 66461.75
-      },
-      "txns": {
-        "m5": {
-          "b": 11,
-          "s": 3
-        },
-        "h1": {
-          "b": 157,
-          "s": 39
-        }
-      },
-      "heat": 38
+      "heat": 55
     },
     {
       "address": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
@@ -682,191 +554,639 @@
       "dex": "pumpswap",
       "imageUrl": null,
       "pairCreatedAt": 1798834159000,
-      "mc": 58295,
-      "liq": 16351.57,
+      "mc": 28014,
+      "liq": 11055.84,
       "ch": {
-        "m5": 6.02,
-        "h1": 38.4,
-        "h24": 131
+        "m5": -8.29,
+        "h1": -15.56,
+        "h24": 10.84
       },
       "vol": {
-        "m5": 1627.54,
-        "h1": 9924.62,
-        "h24": 1294728.38
+        "m5": 1537.17,
+        "h1": 6787.17,
+        "h24": 1346207.47
       },
       "txns": {
         "m5": {
-          "b": 20,
-          "s": 24
+          "b": 28,
+          "s": 11
         },
         "h1": {
-          "b": 125,
-          "s": 175
+          "b": 132,
+          "s": 109
         }
       },
-      "heat": 37
+      "heat": 49
     },
     {
-      "address": "CvtYdhk24Wt33Mq6AB2ZiwP3GFvE388o9nv8ETFWxdz2",
-      "pairAddress": "5EPwgC15norzhTrUZ5bt529zQmaC6KS5rUDz1EKR2yxq",
-      "name": "Spontaneous Replicating Fart",
-      "symbol": "SRF",
+      "address": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
+      "pairAddress": "CA92awhjSRPdcFATzc8imxMjwvrYb5npeodmSXVMXp3W",
+      "name": "Federal Crypto Reserve",
+      "symbol": "FCR",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/JxeDALJ_lNfDxKlS?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798809738000,
-      "mc": 17516,
-      "liq": 7464.93,
+      "imageUrl": null,
+      "pairCreatedAt": 1798748038000,
+      "mc": 27323887,
+      "liq": 332002.45,
       "ch": {
-        "m5": 3.3,
-        "h1": 14.98,
-        "h24": -29.95
+        "m5": 0.4,
+        "h1": 1.04,
+        "h24": -90.84
       },
       "vol": {
-        "m5": 134.13,
-        "h1": 3034.91,
-        "h24": 88888.96
+        "m5": 1034.19,
+        "h1": 22605.91,
+        "h24": 1088064.78
       },
       "txns": {
         "m5": {
-          "b": 7,
-          "s": 9
+          "b": 186,
+          "s": 74
         },
         "h1": {
-          "b": 135,
-          "s": 95
+          "b": 2637,
+          "s": 1052
         }
       },
-      "heat": 36
+      "heat": 49
     },
     {
-      "address": "5N2MgRwDbxFMgmZMS86g55pDjzR6U6414CSTgcVtpump",
-      "pairAddress": "2StmNJgAftkFsV4qnUCzY4zkPz7Cxd5Poki9ZTNFi4zG",
-      "name": "World Peace Coin",
-      "symbol": "Peace",
+      "address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+      "pairAddress": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+      "name": "DIABLO by Grok5",
+      "symbol": "DIABLO",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/GbFSOlOdoxtGKdcH?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798866916000,
-      "mc": 4185,
-      "liq": 3111.47,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/TNnrDPAYlOkv9kfD?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798806686000,
+      "mc": 430510,
+      "liq": 63661.35,
       "ch": {
-        "m5": -4.6,
-        "h1": 28.63,
-        "h24": -82.31
+        "m5": -1.21,
+        "h1": -29.8,
+        "h24": 216
       },
       "vol": {
-        "m5": 81.34,
-        "h1": 1946.46,
-        "h24": 26144.58
+        "m5": 4424.64,
+        "h1": 89057,
+        "h24": 2370863.1
       },
       "txns": {
         "m5": {
-          "b": 4,
+          "b": 51,
+          "s": 47
+        },
+        "h1": {
+          "b": 726,
+          "s": 600
+        }
+      },
+      "heat": 47
+    },
+    {
+      "address": "A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump",
+      "pairAddress": "7JVaMqHLyTkmfJUuYiWcqyRjQuecF23KqbYMuZHTnUfM",
+      "name": "Nicosfried",
+      "symbol": "FRIED",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/1cYX6cXEknA3m6hH?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798753651000,
+      "mc": 22330,
+      "liq": 8478.66,
+      "ch": {
+        "m5": 3,
+        "h1": 20.36,
+        "h24": 51.9
+      },
+      "vol": {
+        "m5": 49.23,
+        "h1": 2749.63,
+        "h24": 16610.59
+      },
+      "txns": {
+        "m5": {
+          "b": 1,
+          "s": 1
+        },
+        "h1": {
+          "b": 38,
+          "s": 33
+        }
+      },
+      "heat": 46
+    },
+    {
+      "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+      "pairAddress": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
+      "name": "self-replicating faucet",
+      "symbol": "faucet",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/d3id0TK8jlsAy5o-?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798698031000,
+      "mc": 39434,
+      "liq": 14886.67,
+      "ch": {
+        "m5": -3.61,
+        "h1": -11.19,
+        "h24": -82.25
+      },
+      "vol": {
+        "m5": 882.03,
+        "h1": 4718.77,
+        "h24": 257878.59
+      },
+      "txns": {
+        "m5": {
+          "b": 38,
+          "s": 30
+        },
+        "h1": {
+          "b": 211,
+          "s": 194
+        }
+      },
+      "heat": 46
+    },
+    {
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "pairAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS COIN",
+      "symbol": "USELESS",
+      "dex": "raydium",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1746886996000,
+      "mc": 90238389,
+      "liq": 2391504.6,
+      "ch": {
+        "m5": -0.05,
+        "h1": -2.79,
+        "h24": -14.41
+      },
+      "vol": {
+        "m5": 3764.83,
+        "h1": 14145.26,
+        "h24": 491742.29
+      },
+      "txns": {
+        "m5": {
+          "b": 6,
           "s": 5
         },
         "h1": {
-          "b": 90,
-          "s": 81
+          "b": 37,
+          "s": 84
         }
       },
-      "heat": 36
+      "heat": 46
     },
     {
-      "address": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
-      "pairAddress": "4c6RVJ6EsLbA9HhV5F88p581u9TAaX1qMMT9K7Yz2t3d",
-      "name": "faucat",
-      "symbol": "FAUCAT",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/O9U1QwuVWx27-zWc?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798861625000,
-      "mc": 21138,
-      "liq": 8444.89,
+      "address": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+      "pairAddress": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+      "name": "Vine Coin",
+      "symbol": "VINE",
+      "dex": "raydium",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/74a2255eb11fd430603a2ae1823456c98a5e241fa2e526c253c92ad16d1fa1ce?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1737591763000,
+      "mc": 7617755,
+      "liq": 1211613.23,
       "ch": {
-        "m5": -12.47,
-        "h1": -8.15,
-        "h24": -10.62
+        "m5": -0.51,
+        "h1": -0.09,
+        "h24": 8.33
       },
       "vol": {
-        "m5": 325.3,
-        "h1": 6202.48,
-        "h24": 149041.58
+        "m5": 1017.09,
+        "h1": 104192.31,
+        "h24": 1144272.26
       },
       "txns": {
         "m5": {
-          "b": 12,
-          "s": 19
+          "b": 14,
+          "s": 12
         },
         "h1": {
-          "b": 327,
-          "s": 437
+          "b": 563,
+          "s": 638
         }
       },
-      "heat": 34
+      "heat": 46
+    },
+    {
+      "address": "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump",
+      "pairAddress": "H8jkTwUbnYvX16VDhFmuVjTaU7zdra79VLS2Pi647Qut",
+      "name": "Charmer",
+      "symbol": "CHARMER",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/zHLapnRfz9EElf8s?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798812851000,
+      "mc": 11605,
+      "liq": 6059.71,
+      "ch": {
+        "m5": 24.19,
+        "h1": 69.07,
+        "h24": -37.05
+      },
+      "vol": {
+        "m5": 2002.9,
+        "h1": 3325.34,
+        "h24": 265500.92
+      },
+      "txns": {
+        "m5": {
+          "b": 22,
+          "s": 28
+        },
+        "h1": {
+          "b": 62,
+          "s": 66
+        }
+      },
+      "heat": 46
     }
   ],
   "graduates": [
     {
-      "address": "U8wsT6Gzyj2uNmWmxzHkCXD11rq2dmWqpXdoXGWpump",
-      "pairAddress": "FqzxcumuFnYbrZtC2TsefEW8xtMgr7BTos39DoawnuuV",
-      "name": "War News Network",
-      "symbol": "WNN",
+      "address": "2hgDtLn2vZ9uDPQiHqqmeXVNAXtmJqY9zpvzfPXdpump",
+      "pairAddress": "2sh1o5NfPtjRUDnefgZ42mfiCKxwTkp511A9bNRDqzvQ",
+      "name": "Magic Carpet Flight",
+      "symbol": "MCF",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/dbIOO4rF-hFs3g4W?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798872544000,
-      "mc": 6298,
-      "liq": 4246.46,
+      "imageUrl": null,
+      "pairCreatedAt": 1798899316000,
+      "mc": 23630,
+      "liq": 8744.88,
       "ch": {
-        "m5": 66.06,
-        "h1": -73.85,
-        "h24": -73.85
+        "m5": -0.26,
+        "h1": -0.26,
+        "h24": -0.26
       },
       "vol": {
-        "m5": 5711.72,
-        "h1": 33083.97,
-        "h24": 33083.97
+        "m5": 1100.7,
+        "h1": 1100.7,
+        "h24": 1100.7
       },
       "txns": {
         "m5": {
-          "b": 156,
-          "s": 158
+          "b": 28,
+          "s": 24
         },
         "h1": {
-          "b": 775,
-          "s": 668
+          "b": 28,
+          "s": 24
         }
       },
-      "heat": 76
+      "heat": 67
     },
     {
-      "address": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
-      "pairAddress": "Bjsc512LY6ZAhUNZ5M5jeAnkp1Ba6ZeAByi84kiqkYJE",
-      "name": "Infinite Pump Glitch",
-      "symbol": "IPG",
+      "address": "BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump",
+      "pairAddress": "FVQz5doguBhpS1K6jpYKcCfQU72xdiueZNWkMUNu9Hu3",
+      "name": "everything is code",
+      "symbol": "code",
       "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/hK3rwnG3P17Pkhuy?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798871497000,
-      "mc": 15707,
-      "liq": 7326.48,
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/0cj6eFXr3JC_D8ZR?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798897921000,
+      "mc": 50843,
+      "liq": 13534.96,
       "ch": {
-        "m5": 31.77,
-        "h1": -34.43,
-        "h24": -34.43
+        "m5": -0.38,
+        "h1": 113,
+        "h24": 113
       },
       "vol": {
-        "m5": 5627.07,
-        "h1": 155491.68,
-        "h24": 155491.68
+        "m5": 17798.3,
+        "h1": 60919.29,
+        "h24": 60919.29
       },
       "txns": {
         "m5": {
-          "b": 145,
-          "s": 122
+          "b": 1290,
+          "s": 756
         },
         "h1": {
-          "b": 3742,
-          "s": 3705
+          "b": 3993,
+          "s": 2324
         }
       },
-      "heat": 65
+      "heat": 91
+    },
+    {
+      "address": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+      "pairAddress": "7KeRRds3fXgVfTzQh93v5nLewTCmeh4MLqqcCs38r54w",
+      "name": "XGames",
+      "symbol": "XGames",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/Extkz-1Tll6lM9x-?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798896619000,
+      "mc": 143931,
+      "liq": 32736.21,
+      "ch": {
+        "m5": -7.14,
+        "h1": 229,
+        "h24": 229
+      },
+      "vol": {
+        "m5": 36487.71,
+        "h1": 511307.62,
+        "h24": 511307.62
+      },
+      "txns": {
+        "m5": {
+          "b": 633,
+          "s": 446
+        },
+        "h1": {
+          "b": 6663,
+          "s": 5530
+        }
+      },
+      "heat": 73
+    },
+    {
+      "address": "DZpciMvLe8dtNMj5h2ymQGN1XyGXsXrfMyxta2n1pump",
+      "pairAddress": "G6JhJxgnUqi9eERt3KEZW11A6wp5ocfgKL2pqFCWkrce",
+      "name": "Darwin",
+      "symbol": "Darwin",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/HMDJ3BvxebtfhQZx?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798895994000,
+      "mc": 4019,
+      "liq": 3081.83,
+      "ch": {
+        "m5": -2.77,
+        "h1": -82.39,
+        "h24": -82.39
+      },
+      "vol": {
+        "m5": 409.87,
+        "h1": 145265.44,
+        "h24": 145265.44
+      },
+      "txns": {
+        "m5": {
+          "b": 8,
+          "s": 26
+        },
+        "h1": {
+          "b": 3276,
+          "s": 3560
+        }
+      },
+      "heat": 60
+    },
+    {
+      "address": "CxKpvJs7MvUjYWR4FFPgwm91hTNpp96gd7RuMQcnpump",
+      "pairAddress": "3YREs6jX3cdAHbixNqtUJ14FtfHvT3uW1YRe4vxARMsq",
+      "name": "mumunch",
+      "symbol": "mumunch",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/uFffJC3pVeZfhYZi?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798892041000,
+      "mc": 1548,
+      "liq": 1535.81,
+      "ch": {
+        "m5": -38.58,
+        "h1": -66.88,
+        "h24": -93.52
+      },
+      "vol": {
+        "m5": 389.64,
+        "h1": 3570.68,
+        "h24": 136593.7
+      },
+      "txns": {
+        "m5": {
+          "b": 1,
+          "s": 4
+        },
+        "h1": {
+          "b": 61,
+          "s": 230
+        }
+      },
+      "heat": 29
+    },
+    {
+      "address": "785PXmxY8vtz2VVVKVuiAQ6TsTcxA9Kke9pWXZo5pump",
+      "pairAddress": "9YTnbYjUGnMpJmGM51gsMzeDTWw4mMyX87oWWapcX2k5",
+      "name": "You're So Fucking Geeked",
+      "symbol": "Geeked",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/zfFGdL-WM5kG9YE1?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798888835000,
+      "mc": 1434,
+      "liq": 1400.23,
+      "ch": {
+        "m5": null,
+        "h1": -3.21,
+        "h24": -93.93
+      },
+      "vol": {
+        "m5": null,
+        "h1": 19.79,
+        "h24": 33216.73
+      },
+      "txns": {
+        "m5": {
+          "b": 0,
+          "s": 0
+        },
+        "h1": {
+          "b": 1,
+          "s": 7
+        }
+      },
+      "heat": 0
+    },
+    {
+      "address": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump",
+      "pairAddress": "GU6Jy7A13qujbXeEBfJbuHx7mQbxhHVdUoyWhGgtHic",
+      "name": "Bool",
+      "symbol": "Bool",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/kvTbOBk1dCxgn00g?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798887710000,
+      "mc": 25073,
+      "liq": 9972.44,
+      "ch": {
+        "m5": -22.32,
+        "h1": -67.12,
+        "h24": -11.42
+      },
+      "vol": {
+        "m5": 8760.21,
+        "h1": 95348.17,
+        "h24": 748430.37
+      },
+      "txns": {
+        "m5": {
+          "b": 142,
+          "s": 215
+        },
+        "h1": {
+          "b": 1939,
+          "s": 2216
+        }
+      },
+      "heat": 62
+    },
+    {
+      "address": "2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump",
+      "pairAddress": "7g6z9U5t6iTGPgyPKrXHd9zD9DHb9ETnNcNrH7GMaqHq",
+      "name": "SliTaz",
+      "symbol": "SliTaz",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/sGAkwoDog-IDPylP?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798886709000,
+      "mc": 10087,
+      "liq": 5409.31,
+      "ch": {
+        "m5": -4.28,
+        "h1": -30.99,
+        "h24": -57.69
+      },
+      "vol": {
+        "m5": 160.87,
+        "h1": 6438.86,
+        "h24": 79629.83
+      },
+      "txns": {
+        "m5": {
+          "b": 5,
+          "s": 5
+        },
+        "h1": {
+          "b": 149,
+          "s": 130
+        }
+      },
+      "heat": 40
+    },
+    {
+      "address": "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
+      "pairAddress": "Gmu9bta8usB6FBF4fvm3AqNfqsScUDPEWBYhRoVBsaqD",
+      "name": "matrix curve",
+      "symbol": "matrix",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/JgrQ9t_gndWC6YfM?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798885689000,
+      "mc": 1500,
+      "liq": 1458.47,
+      "ch": {
+        "m5": -2.95,
+        "h1": -0.71,
+        "h24": -93.11
+      },
+      "vol": {
+        "m5": 5.33,
+        "h1": 11.11,
+        "h24": 27651.05
+      },
+      "txns": {
+        "m5": {
+          "b": 0,
+          "s": 1
+        },
+        "h1": {
+          "b": 1,
+          "s": 2
+        }
+      },
+      "heat": 25
+    },
+    {
+      "address": "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+      "pairAddress": "Ai9x2vGS47xc4sfAY6XG4cQyeRDq4Lhd6ooDGz8hxAk4",
+      "name": "Monstead",
+      "symbol": "MONSTEAD",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/Wj3ljl0iUiZwJW4N?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798884305000,
+      "mc": 15324,
+      "liq": 6995.06,
+      "ch": {
+        "m5": -14.26,
+        "h1": -3.32,
+        "h24": -37.65
+      },
+      "vol": {
+        "m5": 377.48,
+        "h1": 5393.41,
+        "h24": 152988.65
+      },
+      "txns": {
+        "m5": {
+          "b": 2,
+          "s": 6
+        },
+        "h1": {
+          "b": 97,
+          "s": 102
+        }
+      },
+      "heat": 34
+    },
+    {
+      "address": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+      "pairAddress": "7iTuk7JjEkS1JPBGeyc1JojqNdDCf3wbbKVLW3mVtSoM",
+      "name": "Greg",
+      "symbol": "Greg",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/uQCXLVefBO9J9QcX?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798877570000,
+      "mc": 261231,
+      "liq": 35671.39,
+      "ch": {
+        "m5": -5.92,
+        "h1": -11.39,
+        "h24": 1080
+      },
+      "vol": {
+        "m5": 12897.62,
+        "h1": 195205.05,
+        "h24": 1263095.95
+      },
+      "txns": {
+        "m5": {
+          "b": 160,
+          "s": 187
+        },
+        "h1": {
+          "b": 2534,
+          "s": 2928
+        }
+      },
+      "heat": 64
+    },
+    {
+      "address": "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump",
+      "pairAddress": "3EV7XF7Ax7LhEy7R27Rb3UqrQmszk4QhgZtHEdPbe3xQ",
+      "name": "AI Comedian News",
+      "symbol": "ACN",
+      "dex": "pumpswap",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/SRCvsXGM8oFEBT_K?width=800&height=800&quality=95&format=auto",
+      "pairCreatedAt": 1798875241000,
+      "mc": 38140,
+      "liq": 11930.91,
+      "ch": {
+        "m5": -6.31,
+        "h1": -14.93,
+        "h24": 66.26
+      },
+      "vol": {
+        "m5": 478.02,
+        "h1": 9916.33,
+        "h24": 239194.93
+      },
+      "txns": {
+        "m5": {
+          "b": 26,
+          "s": 16
+        },
+        "h1": {
+          "b": 250,
+          "s": 236
+        }
+      },
+      "heat": 38
     },
     {
       "address": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
@@ -876,29 +1196,29 @@
       "dex": "pumpswap",
       "imageUrl": "https://cdn.dexscreener.com/cms/images/hQbaDKxPguXaP3_J?width=800&height=800&quality=95&format=auto",
       "pairCreatedAt": 1798867764000,
-      "mc": 112180,
-      "liq": 22058.16,
+      "mc": 172160,
+      "liq": 28171.08,
       "ch": {
-        "m5": -17.22,
-        "h1": 148,
-        "h24": 398
+        "m5": -6.28,
+        "h1": 225,
+        "h24": 664
       },
       "vol": {
-        "m5": 17363.07,
-        "h1": 295199.89,
-        "h24": 524244
+        "m5": 24874.84,
+        "h1": 130559.65,
+        "h24": 868749.95
       },
       "txns": {
         "m5": {
-          "b": 218,
-          "s": 345
+          "b": 347,
+          "s": 373
         },
         "h1": {
-          "b": 6113,
-          "s": 6642
+          "b": 1615,
+          "s": 1943
         }
       },
-      "heat": 67
+      "heat": 75
     },
     {
       "address": "Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump",
@@ -908,61 +1228,29 @@
       "dex": "pumpswap",
       "imageUrl": "https://cdn.dexscreener.com/cms/images/XwMmUjC9gPT0vKiv?width=800&height=800&quality=95&format=auto",
       "pairCreatedAt": 1798866949000,
-      "mc": 2404,
-      "liq": 2120.94,
+      "mc": 2184,
+      "liq": 1969.41,
       "ch": {
-        "m5": 4.65,
-        "h1": -5.12,
-        "h24": -89.59
+        "m5": -2.17,
+        "h1": 0.54,
+        "h24": -90.54
       },
       "vol": {
-        "m5": 45.21,
-        "h1": 373.32,
-        "h24": 31249.7
+        "m5": null,
+        "h1": 30.59,
+        "h24": 31664.39
       },
       "txns": {
         "m5": {
+          "b": 0,
+          "s": 1
+        },
+        "h1": {
           "b": 3,
-          "s": 2
-        },
-        "h1": {
-          "b": 25,
-          "s": 75
+          "s": 12
         }
       },
-      "heat": 23
-    },
-    {
-      "address": "5N2MgRwDbxFMgmZMS86g55pDjzR6U6414CSTgcVtpump",
-      "pairAddress": "2StmNJgAftkFsV4qnUCzY4zkPz7Cxd5Poki9ZTNFi4zG",
-      "name": "World Peace Coin",
-      "symbol": "Peace",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/GbFSOlOdoxtGKdcH?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798866916000,
-      "mc": 4185,
-      "liq": 3111.47,
-      "ch": {
-        "m5": -4.6,
-        "h1": 28.63,
-        "h24": -82.31
-      },
-      "vol": {
-        "m5": 81.34,
-        "h1": 1946.46,
-        "h24": 26144.58
-      },
-      "txns": {
-        "m5": {
-          "b": 4,
-          "s": 5
-        },
-        "h1": {
-          "b": 90,
-          "s": 81
-        }
-      },
-      "heat": 36
+      "heat": 3
     },
     {
       "address": "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump",
@@ -972,317 +1260,29 @@
       "dex": "pumpswap",
       "imageUrl": "https://cdn.dexscreener.com/cms/images/4Bpbu2qMDkxrVvyE?width=800&height=800&quality=95&format=auto",
       "pairCreatedAt": 1798865836000,
-      "mc": 13896,
-      "liq": 6826.51,
+      "mc": 6883,
+      "liq": 4478.04,
       "ch": {
-        "m5": 30.84,
-        "h1": -79.4,
-        "h24": -39.02
+        "m5": -1.9,
+        "h1": -44.43,
+        "h24": -69.79
       },
       "vol": {
-        "m5": 2442.97,
-        "h1": 68435.85,
-        "h24": 377360.4
+        "m5": 35.84,
+        "h1": 1228.04,
+        "h24": 402276.44
       },
       "txns": {
         "m5": {
-          "b": 35,
-          "s": 27
-        },
-        "h1": {
-          "b": 1396,
-          "s": 1436
-        }
-      },
-      "heat": 62
-    },
-    {
-      "address": "4fpNiEhezHnEwqWdVGDZncavSuTUM9rhMYsn3FCXpump",
-      "pairAddress": "DpoSYQ1K7P4s4gNK4hyNTYQseHKb22FGtzhZ3H6CBHWP",
-      "name": "War Pad",
-      "symbol": "WARPAD",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/X4SPd6BJ60emESNL?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798865673000,
-      "mc": 1810,
-      "liq": 1703.31,
-      "ch": {
-        "m5": 5.2,
-        "h1": 2.27,
-        "h24": -93.4
-      },
-      "vol": {
-        "m5": 90.65,
-        "h1": 635.71,
-        "h24": 31667.51
-      },
-      "txns": {
-        "m5": {
-          "b": 3,
-          "s": 2
+          "b": 0,
+          "s": 3
         },
         "h1": {
           "b": 15,
-          "s": 24
+          "s": 26
         }
       },
-      "heat": 25
-    },
-    {
-      "address": "HCwqDATns3x55XPuvPMR5bDosvkLX1LzLzkRqacupump",
-      "pairAddress": "4iJnUvMpgcTRb2hBHJtejmXWppzRxrkfenGFMk41ZcYg",
-      "name": "Clones",
-      "symbol": "CLONE",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/NKIrY9VFH_EQb0dR?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798865396000,
-      "mc": 9753,
-      "liq": 5348.94,
-      "ch": {
-        "m5": 4.67,
-        "h1": -62.27,
-        "h24": -60.4
-      },
-      "vol": {
-        "m5": 369.39,
-        "h1": 10222.64,
-        "h24": 80136.37
-      },
-      "txns": {
-        "m5": {
-          "b": 15,
-          "s": 5
-        },
-        "h1": {
-          "b": 225,
-          "s": 195
-        }
-      },
-      "heat": 50
-    },
-    {
-      "address": "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump",
-      "pairAddress": "B6NiZtXdVHBf797gxUJNVruMVYZ5gxM3ePg67nQrCgaC",
-      "name": "YouChan",
-      "symbol": "YOUCHAN",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/zfhBd9pdHEoG8_aY?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798864073000,
-      "mc": 1668,
-      "liq": 1610.03,
-      "ch": {
-        "m5": -0.53,
-        "h1": 2.49,
-        "h24": -93.31
-      },
-      "vol": {
-        "m5": 2.81,
-        "h1": 60.54,
-        "h24": 113887.58
-      },
-      "txns": {
-        "m5": {
-          "b": 1,
-          "s": 0
-        },
-        "h1": {
-          "b": 7,
-          "s": 2
-        }
-      },
-      "heat": 25
-    },
-    {
-      "address": "3wQ58LW9VYCDnwkcYmBS8kpQSWUEgtcSn9kHgHhopump",
-      "pairAddress": "EDfrS6j6AJmGpUcu9aJajvDTHKBmimcuJBZqHQZXc1K4",
-      "name": "Live until 4/20/2027",
-      "symbol": "HIGHER",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/qpVh4fa4EOmk1bl3?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798863824000,
-      "mc": 1428,
-      "liq": 1401.57,
-      "ch": {
-        "m5": null,
-        "h1": 0.38,
-        "h24": -94.01
-      },
-      "vol": {
-        "m5": null,
-        "h1": 15.92,
-        "h24": 43940.37
-      },
-      "txns": {
-        "m5": {
-          "b": 0,
-          "s": 0
-        },
-        "h1": {
-          "b": 1,
-          "s": 6
-        }
-      },
-      "heat": 0
-    },
-    {
-      "address": "6ERP3jX2QN6XEEW1xy2xayqhhup27DK43i5dP9HApump",
-      "pairAddress": "6go5ghBhr9bAt79UDGop7kjgsrAkjRYRitZ9n8aSuz6i",
-      "name": "Rung",
-      "symbol": "RUNG",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/U1wAVuYhnsog9UM6?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798863477000,
-      "mc": 1346,
-      "liq": 1327.79,
-      "ch": {
-        "m5": null,
-        "h1": -1.33,
-        "h24": -94.37
-      },
-      "vol": {
-        "m5": null,
-        "h1": 1.26,
-        "h24": 54417.58
-      },
-      "txns": {
-        "m5": {
-          "b": 0,
-          "s": 0
-        },
-        "h1": {
-          "b": 0,
-          "s": 1
-        }
-      },
-      "heat": 0
-    },
-    {
-      "address": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-      "pairAddress": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
-      "name": "The Willow Tree",
-      "symbol": "Willow",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/GghT534BPkYBds-S?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798861735000,
-      "mc": 280560,
-      "liq": 36063.49,
-      "ch": {
-        "m5": -17.01,
-        "h1": 104,
-        "h24": 1096
-      },
-      "vol": {
-        "m5": 14230.2,
-        "h1": 283512.92,
-        "h24": 1028084.77
-      },
-      "txns": {
-        "m5": {
-          "b": 201,
-          "s": 203
-        },
-        "h1": {
-          "b": 3825,
-          "s": 4215
-        }
-      },
-      "heat": 66
-    },
-    {
-      "address": "CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump",
-      "pairAddress": "DHav7LAsTT26T1e6T1XmbdiSYCc2CveGt1zgVDzWoZXR",
-      "name": "Quantum Shinobi",
-      "symbol": "QHINOBI",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/ngbpDBIyMYr2nwIH?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798861650000,
-      "mc": 1187,
-      "liq": 1246.84,
-      "ch": {
-        "m5": null,
-        "h1": -1.15,
-        "h24": -95.07
-      },
-      "vol": {
-        "m5": null,
-        "h1": 3.33,
-        "h24": 233516.23
-      },
-      "txns": {
-        "m5": {
-          "b": 0,
-          "s": 0
-        },
-        "h1": {
-          "b": 1,
-          "s": 1
-        }
-      },
-      "heat": 5
-    },
-    {
-      "address": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
-      "pairAddress": "4c6RVJ6EsLbA9HhV5F88p581u9TAaX1qMMT9K7Yz2t3d",
-      "name": "faucat",
-      "symbol": "FAUCAT",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/O9U1QwuVWx27-zWc?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798861625000,
-      "mc": 21138,
-      "liq": 8444.89,
-      "ch": {
-        "m5": -12.47,
-        "h1": -8.15,
-        "h24": -10.62
-      },
-      "vol": {
-        "m5": 325.3,
-        "h1": 6202.48,
-        "h24": 149041.58
-      },
-      "txns": {
-        "m5": {
-          "b": 12,
-          "s": 19
-        },
-        "h1": {
-          "b": 327,
-          "s": 437
-        }
-      },
-      "heat": 34
-    },
-    {
-      "address": "6qGHfdsTVU9KKhqwp5GzxYXBYwCXN4uPP6FPmmSmpump",
-      "pairAddress": "DDDBMULgY6mEWLohBaWJW7a3R88W7U26cibLjiVqCis9",
-      "name": "World War 3 (2027)",
-      "symbol": "WW3",
-      "dex": "pumpswap",
-      "imageUrl": "https://cdn.dexscreener.com/cms/images/Qh71pTq8yqqJw3J3?width=800&height=800&quality=95&format=auto",
-      "pairCreatedAt": 1798858897000,
-      "mc": 14841,
-      "liq": 7150.91,
-      "ch": {
-        "m5": 2.23,
-        "h1": -4.26,
-        "h24": -37.01
-      },
-      "vol": {
-        "m5": 29.29,
-        "h1": 2751.93,
-        "h24": 384753.57
-      },
-      "txns": {
-        "m5": {
-          "b": 3,
-          "s": 0
-        },
-        "h1": {
-          "b": 80,
-          "s": 66
-        }
-      },
-      "heat": 24
+      "heat": 12
     }
   ]
 }
